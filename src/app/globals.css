@@ -1,26 +1,104 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+:root{
+  --font-inter: "Inter", sans-serif;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+   --color-primary: #031434;    
+  --color-primary-2: #0A74DC;  
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+   font-family: var(--font-inter), sans-serif;
 }
+
+.input-focus-primary:focus {
+  border-color: var(--color-primary-2) !important;
+  outline: none;
+}
+
+/* Table border color */
+.custom-table .ant-table,
+.custom-table .ant-table-container,
+.custom-table .ant-table-thead > tr > th,
+.custom-table .ant-table-tbody > tr > td {
+  border-color: #A4A7B766 !important;
+}
+
+/* Header text color */
+.custom-table .ant-table-thead > tr > th {
+  color: #A4A7B7 !important;
+  font-weight: 500;
+}
+
+/* Body row text color */
+.custom-table .ant-table-tbody > tr > td {
+  color: #303B54 !important;
+  
+}
+
+/* Remove border between checkbox column and first column */
+.custom-table .ant-table-selection-col {
+  border-right: none !important;
+}
+
+.custom-table .ant-table {
+  font-size: 14px !important;
+}
+
+/* Make pagination buttons rounded and styled */
+.ant-pagination-item {
+  border-radius: 8px !important;
+  border: 1px solid #d1d5db !important; /* Tailwind gray-300 */
+}
+
+.ant-pagination-item a {
+  color: #303b54 !important; /* your text color */
+}
+
+.ant-pagination-item-active {
+  background-color: #303b54 !important;
+  border-color: #303b54 !important;
+}
+
+.ant-pagination-item-active a {
+  color: #fff !important;
+}
+
+.ant-pagination-prev button,
+.ant-pagination-next button {
+  border-radius: 6px;
+  background: #f3f4f6; /* Tailwind gray-100 */
+  border: 1px solid #d1d5db;
+  color: #303b54;
+}
+
+.ant-pagination-prev button:hover,
+.ant-pagination-next button:hover {
+  background: #e5e7eb; /* Tailwind gray-200 */
+}
+
+/* custom-table overrides */
+.custom-table td,
+.custom-table th {
+  border-right: none !important;
+}
+
+.custom-table td:last-child,
+.custom-table th:last-child {
+  border-right: 1px solid #f0f0f0 !important; /* keep the outer right border */
+}
+
+/* Optional hover row styling */
+.custom-table .ant-table-tbody > tr:hover > td {
+  background-color: #f5f5f5;
+}
+
+.text-color{
+  color: #ffff !important;
+}
+
+
