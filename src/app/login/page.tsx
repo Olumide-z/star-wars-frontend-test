@@ -87,7 +87,7 @@ export default function LoginPage() {
 
             <form
               onSubmit={handleSubmit}
-              className="md:mt-[3rem] mt-8 space-y-6"
+              className="md:mt-[3rem] mt-8 space-y-10"
             >
               {/* Email */}
               <div className="relative">

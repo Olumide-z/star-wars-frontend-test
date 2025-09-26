@@ -71,7 +71,7 @@ export default function Overview() {
 
         <h3 className="p-6 text-[#A4A7B7]">Films</h3>
         {/* Table */}
-        <div className="px-6 pb-6 max-w-[1300px] overflow-x-auto">
+        <div className="px-6 pb-12 max-w-[1300px] overflow-x-auto">
           <FilmTable />
         </div>
       </div>
